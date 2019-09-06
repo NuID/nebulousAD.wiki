@@ -2,7 +2,7 @@
 ## Quicklinks:
 *  [API Documentation](API-Documentation)
 *  [Tool Installation and Setup](Installation-Guide)
-*  [About K-Anonymity](k-anon)
+*  [About K-Anonymity](K-Anonymity)
 
 ## About
 Nebulous Active Directory (or NebulousAD) is a tool built to audit user passwords in Active Directory. 
