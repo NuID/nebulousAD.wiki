@@ -1,7 +1,7 @@
 # NebulousAD Hashchecking Tool
 ## Quicklinks:
 *  [API Documentation](API-Documentation)
-*  [Tool Installation and Setup](install-guide)
+*  [Tool Installation and Setup](Installation-Guide)
 *  [About K-Anonymity](k-anon)
 
 ## About
